@@ -8,45 +8,37 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/kanboard-ink.svg">
-  <img alt="Kanboard activity" src="shingle/kanboard-paper.svg" width="844">
-</picture>
+  <img alt="Kanboard activity" src="shingle/kanboard-paper.svg" width="844"></picture>
 </p>
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/languages-ink.svg">
-  <img alt="Top languages" src="shingle/languages-paper.svg" width="844">
-</picture>
+  <img alt="Top languages" src="shingle/languages-paper.svg" width="844"></picture>
 </p>
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/contributions-ink.svg">
-  <img alt="GitHub contributions" src="shingle/contributions-paper.svg" width="844">
-</picture>
+  <img alt="GitHub contributions" src="shingle/contributions-paper.svg" width="844"></picture>
 </p>
 
 <p>
 <a href="https://github.com/carmelosantana/kanboard-modmenu"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-plugins-ink.svg">
-  <img alt="kanboard" src="shingle/badge-plugins-paper.svg">
-</picture></a>
+  <img alt="kanboard" src="shingle/badge-plugins-paper.svg"></picture></a>
 <a href="https://github.com/carmelosantana?tab=repositories&amp;q=minecraft"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-minecraft-ink.svg">
-  <img alt="minecraft" src="shingle/badge-minecraft-paper.svg">
-</picture></a>
+  <img alt="minecraft" src="shingle/badge-minecraft-paper.svg"></picture></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-server-ink.svg">
-  <img alt="minecraft server: play.xpfarm.org" src="shingle/badge-server-paper.svg">
-</picture>
+  <img alt="minecraft server: play.xpfarm.org" src="shingle/badge-server-paper.svg"></picture>
 <a href="https://packagist.org/packages/carmelosantana/php-agents"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-php-agents-ink.svg">
-  <img alt="php-agents" src="shingle/badge-php-agents-paper.svg">
-</picture></a>
+  <img alt="php-agents" src="shingle/badge-php-agents-paper.svg"></picture></a>
 <a href="https://veilbreak.ai"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-veilbreak-ink.svg">
-  <img alt="veilbreak discord" src="shingle/badge-veilbreak-paper.svg">
-</picture></a>
+  <img alt="veilbreak discord" src="shingle/badge-veilbreak-paper.svg"></picture></a>
 </p>
 
 I live in Newburgh, New York, where I work as a PHP technical lead, WordPress architect, and AI systems builder. After more than fifteen years of production PHP and WordPress work, I spend most of my time bringing practical AI agents, MCP servers, and automation into that same stack.
