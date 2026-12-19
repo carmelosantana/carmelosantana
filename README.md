@@ -23,7 +23,7 @@
   <img alt="GitHub contributions" src="shingle/contributions-paper.svg" width="844"></picture>
 </p>
 
-<p>
+<p align="center">
 <a href="https://github.com/carmelosantana/kanboard-modmenu"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/badge-plugins-ink.svg">
   <img alt="kanboard" src="shingle/badge-plugins-paper.svg"></picture></a>
@@ -41,7 +41,7 @@
   <img alt="veilbreak discord" src="shingle/badge-veilbreak-paper.svg"></picture></a>
 </p>
 
-I live in Newburgh, New York, where I work as a PHP technical lead, WordPress architect, and AI systems builder. After more than fifteen years of production PHP and WordPress work, I spend most of my time bringing practical AI agents, MCP servers, and automation into that same stack.
+I live in Newburgh, New York, where I work as a PHP technical lead, WordPress architect, and AI systems builder. After twenty years of building web platforms, I spend most of my time bringing practical AI agents, MCP servers, and automation to PHP and WordPress.
 
 ## Work with me
 
@@ -61,7 +61,7 @@ I also maintain two open source plugin ecosystems. Under the name Beige Factory,
 
 ## Client and research work
 
-My client work includes GPU acceleration for a financial analysis pipeline at [Zoltar Predicts](https://zoltarpredicts.com), an AI chatbot and load-balanced WordPress for [OneGuide](https://askoneguide.com), and WorldAuto CPO, a national certified pre-owned vehicle platform.
+These days I work with [Updater](https://updater.com), where I built the design-to-code workflow behind their new website. It gives their engineers shared components, design rules, and reusable AI skills, and it has helped them take a design to a working component in about an hour and a half, where it used to take about a week. My other client work includes GPU acceleration for a financial analysis pipeline at [Zoltar Predicts](https://zoltarpredicts.com), and WorldAuto CPO, a national certified pre-owned vehicle platform.
 
 I also work on [Veilbreak](https://veilbreak.ai), an open research platform for cognitive physics, the study of how consciousness, perception, and physical reality meet, run by Code of Reality. I build the platform itself: the site, the REST API, and the MCP server researchers use to share protocols and experiments.
 
