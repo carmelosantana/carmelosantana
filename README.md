@@ -1,26 +1,20 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/header-ink.svg">
-  <img alt="carmelo santana" src="shingle/header-paper.svg" width="844">
+  <img alt="Carmelo Santana" src="shingle/header-paper.svg" width="844">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="shingle/kanboard-ink.svg">
-  <img alt="Kanboard activity" src="shingle/kanboard-paper.svg" width="844"></picture>
+  <source media="(prefers-color-scheme: dark)" srcset="shingle/activity-ink.svg">
+  <img alt="Activity" src="shingle/activity-paper.svg" width="844"></picture>
 </p>
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="shingle/languages-ink.svg">
   <img alt="Top languages" src="shingle/languages-paper.svg" width="844"></picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="shingle/contributions-ink.svg">
-  <img alt="GitHub contributions" src="shingle/contributions-paper.svg" width="844"></picture>
 </p>
 
 <p align="center">
@@ -41,26 +35,31 @@
   <img alt="veilbreak discord" src="shingle/badge-veilbreak-paper.svg"></picture></a>
 </p>
 
-I live in Newburgh, New York, where I work as a PHP technical lead, WordPress architect, and AI systems builder. After twenty years of building web platforms, I spend most of my time bringing practical AI agents, MCP servers, and automation to PHP and WordPress.
+20 years building web platforms. Now bringing AI agents, MCP servers and automation to PHP and WordPress.
 
-## Work with me
+[carmelosantana.com](https://carmelosantana.com) · [Résumé](https://carmelosantana.com/resume) · [LinkedIn](https://linkedin.com/in/carmelosantana)
 
-Most of my client work falls into three areas, with full details at [carmelosantana.com/#hire](https://carmelosantana.com/#hire).
+## Hire
 
-- **AI in PHP and WordPress:** agents, MCP servers, and automation for existing apps ([book a call](https://cal.com/carmelosantana/project-discovery)).
-- **WordPress rescue:** free triage and fixed-price repair for broken, hacked, or slow sites ([carmelosantana.com/rescue](https://carmelosantana.com/rescue)).
-- **Fractional technical lead:** ongoing technical leadership on a monthly retainer ([book a call](https://cal.com/carmelosantana/project-discovery)).
+- **[AI-native PHP and WordPress](https://carmelosantana.com/hire):** Agents, MCP servers and automation in your app. Project-based.
+- **[WordPress Rescue](https://carmelosantana.com/rescue):** Down, hacked or slow sites. Free triage, fixed price.
+- **[Fractional technical lead](https://carmelosantana.com/hire):** Direction, code review, PHP and AI support. Monthly retainer.
 
-## Open source projects
+[Book a call](https://cal.com/carmelosantana/project-discovery). The first one is 15 minutes.
 
-Much of my open source work centers on running AI cleanly in PHP. [php-agents](https://github.com/carmelosantana/php-agents) brings tool-using agents to plain PHP 8.4 through one interface for Ollama, llama.cpp, OpenAI, Anthropic, Gemini, xAI, and Mistral, with tools, structured output, and streaming. It powers [Alpaca Bot](https://github.com/carmelosantana/alpaca-bot), my Kanboard AI plugins, and [Coqui](https://agentcoqui.com). Built on top of it, Coqui is an open source PHP 8.4 agent runtime with persistent memory, model routing, background and scheduled tasks, skills written in Markdown, and a REST API, keeping safety layers between the agent and the machine.
+## Software
 
-Around that stack, I build tools for multi-model work, video, and testing. [Swarm](https://github.com/carmelosantana/swarm) coordinates several AI models as one team, and [MetaModels](https://carmelosantana.com/metamodels) (coming soon, with a waitlist) is a self-hosted proxy putting Ollama and ComfyUI behind one API. For video, [LoopyCut](https://github.com/carmelosantana/loopycut-cli) finds seamless loop points and trims to them. For WordPress, [wp-journeys](https://github.com/carmelosantana/wp-journeys) walks through a plugin as six different kinds of user, from an anonymous visitor to an administrator, then uninstalls it and checks for anything left behind.
+- **[Kanboard plugins](https://carmelosantana.com/kanboard):** Planning, billing and AI for the Kanboard project board. [ModMenu](https://github.com/carmelosantana/kanboard-modmenu) installs and updates them.
+- **[PHP Agents](https://github.com/carmelosantana/php-agents):** A model, some tools, and the loop between them. Plain PHP 8.4, with Ollama, llama.cpp, OpenAI, Anthropic, Gemini, xAI and Mistral.
+- **[Coqui](https://agentcoqui.com):** Agent runtime built on PHP Agents. Persistent memory, scheduled tasks, Markdown skills, REST API.
+- **[Alpaca Bot](https://github.com/carmelosantana/alpaca-bot):** Private AI chat inside WordPress, on a model you host.
+- **[wp-journeys](https://github.com/carmelosantana/wp-journeys):** Tests a WordPress plugin as six kinds of user, then uninstalls it and checks for anything left behind.
+- **[Swarm](https://github.com/carmelosantana/swarm):** Several AI models working as one team.
+- **[LoopyCut](https://github.com/carmelosantana/loopycut-cli):** Finds seamless loop points in video and trims to them.
+- **[CraftKeeper](https://github.com/carmelosantana/CraftKeeper):** Minecraft server control plane. Every change is proposed, approved and logged.
+- **[Paper plugins](https://github.com/carmelosantana?tab=repositories&q=minecraft):** Minecraft server plugins, live on `play.xpfarm.org`.
+- **[MetaModels](https://carmelosantana.com/metamodels):** One endpoint for Ollama, ComfyUI and hosted models. Coming soon.
 
-I also maintain two open source plugin ecosystems. Under the name Beige Factory, I publish a large family of plugins for the Kanboard project board, with [ModMenu](https://github.com/carmelosantana/kanboard-modmenu) handling installs and updates from inside Kanboard. For Minecraft, I write Paper server plugins anyone can try on the public server at `play.xpfarm.org`, along with [CraftKeeper](https://github.com/carmelosantana/CraftKeeper), a server control plane where every change is proposed, approved, and logged.
+## Research
 
-## Looking ahead
-
-What is coming next for your team, and where does the work still drag? Those are the questions I like to start with, looking ahead together at what could be easier and reducing friction for team members wherever possible. Often that takes shape as practical AI agents, MCP servers, and automating workflows while maintaining accountability.
-
-Looking ahead for me also means going further with the cognitive research at [Veilbreak](https://veilbreak.ai), an open platform run by Code of Reality that studies how consciousness, perception, and physical reality meet. Its first work looks at visual perception, and I build the software researchers use to share experiments. If you want to talk about your team's next steps, or you are curious about that research, you can reach me at [carmelosantana.com](https://carmelosantana.com) or on [LinkedIn](https://linkedin.com/in/carmelosantana).
+[Veilbreak](https://veilbreak.ai) is an open platform run by Code of Reality. It studies how consciousness, perception and physical reality meet, starting with visual perception.
