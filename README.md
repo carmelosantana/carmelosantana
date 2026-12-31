@@ -49,7 +49,7 @@
 
 ## Software
 
-- **[OmParse](https://carmelosantana.com/software/omparse)** — Join recordings and split lessons into named WAV chapters.
+- **[OmParse](https://carmelosantana.com/software/omparse):** Join recordings and split them into named parts. Runs in the browser.
 - **[Kanboard plugins](https://carmelosantana.com/kanboard):** Planning, billing and AI for the Kanboard project board. [ModMenu](https://github.com/carmelosantana/kanboard-modmenu) installs and updates them.
 - **[PHP Agents](https://github.com/carmelosantana/php-agents):** A model, some tools, and the loop between them. Plain PHP 8.4, with Ollama, llama.cpp, OpenAI, Anthropic, Gemini, xAI and Mistral.
 - **[Coqui](https://agentcoqui.com):** Agent runtime built on PHP Agents. Persistent memory, scheduled tasks, Markdown skills, REST API.
